@@ -131,4 +131,3 @@ The project is an illustrative portfolio with generated architecture and destina
 ## Credits and attribution
 
 Concept implementation and developer attribution by [Tagiyev Dev](https://tagiyevdev.site/). Architectural and destination concept imagery was generated with OpenAI ImageGen for this project.
-
